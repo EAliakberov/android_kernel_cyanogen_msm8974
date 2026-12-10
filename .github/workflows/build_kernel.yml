@@ -33,7 +33,7 @@ jobs:
           ./scripts/config --enable CONFIG_SWAP
           ./scripts/config --enable CONFIG_ZSMALLOC
           ./scripts/config --enable CONFIG_ZRAM
-          make olddefconfig
+          yes "" | make oldconfig
 
       - name: Compile zImage-dtb
         run: |
