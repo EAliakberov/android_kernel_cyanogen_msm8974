@@ -20,9 +20,10 @@ jobs:
 
       - name: Download GCC 4.9 toolchain
         run: |
-          HOST="https://googlesource.com"
+          SUB="android"
+          DOM="googlesource.com"
           REPO="platform/prebuilts/gcc/linux-x86/arm/arm-linux-androideabi-4.9"
-          git clone --depth=1 "$HOST/$REPO" toolchain
+          git clone --depth=1 "https://${SUB}.${DOM}/${REPO}" toolchain
 
       - name: Configure kernel with SWAP and ZRAM
         run: |
